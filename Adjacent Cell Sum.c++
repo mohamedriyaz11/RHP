@@ -20,4 +20,8 @@ int main(){
     }
     std::cout<<"Sum of adjacent cells:"<<sum<<std::endl;
     return 0;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> aef83a9eb48585b3910d42b0859cd8a34e43cc5b
