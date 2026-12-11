@@ -1,2 +1,5 @@
-/
-.exe
+# Ignore executable files
+*.exe
+
+# Ignore build folder
+build/
