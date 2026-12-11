@@ -37,6 +37,6 @@ int main(){
             }
             i=j;
         }
-        cout << *max_element(dp.begin(),dp.end()) << endl;
+        cout << *max_element(dp.begin(),dp.end())<<endl;
     }
 }

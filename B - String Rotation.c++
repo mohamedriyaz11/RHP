@@ -6,6 +6,6 @@ int main(){
     string a,b;
     cin>>a>>b;
     a.append(a);
-    if(a.contains(b)) cout<<"Yes"<<endl;
+    if(a.contains(b)) cout<<"Yes"<<endl;    
     else cout<<"No"<<endl;
 }
