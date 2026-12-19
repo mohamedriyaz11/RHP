@@ -56,5 +56,14 @@
   "C_Cpp_Runner.showCompilationTime": false,
   "C_Cpp_Runner.useLinkTimeOptimization": false,
   "C_Cpp_Runner.msvcSecureNoWarnings": false,
-  "C_Cpp.errorSquiggles": "disabled"
+  "C_Cpp.errorSquiggles": "disabled",
+  "cpTestcases.cppCompilerArgs": [
+    "-std=gnu++17",
+    "-O2",
+    "-Wl,--stack,536870912"
+  ],
+  "cpTestcases.cCompilerArgs": [
+    "-O2",
+    "-Wl,--stack,536870912"
+  ]
 }
